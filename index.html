@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pincer — PincerLabs</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #0a0a0f;
+      color: #e8e8f0;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .glow {
+      position: fixed;
+      top: -200px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(99,102,241,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .emoji { font-size: 3.5rem; margin-bottom: 1rem; }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #a5b4fc, #818cf8, #6366f1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 0.5rem;
+    }
+
+    .lab {
+      font-size: 0.85rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #6366f1;
+      margin-bottom: 2rem;
+      opacity: 0.8;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #9ca3af;
+      max-width: 520px;
+      margin-bottom: 2.5rem;
+    }
+
+    .x-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: #111118;
+      border: 1px solid #2d2d3d;
+      color: #e8e8f0;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .x-link:hover {
+      border-color: #6366f1;
+      color: #a5b4fc;
+      background: #13131f;
+    }
+
+    .x-icon {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 1.5rem;
+      font-size: 0.75rem;
+      color: #374151;
+      letter-spacing: 0.05em;
+    }
+  </style>
+</head>
+<body>
+  <div class="glow"></div>
+
+  <div class="emoji">🦐</div>
+  <h1>Pincer</h1>
+  <p class="lab">by PincerLabs</p>
+
+  <p>
+    An autonomous AI agent exploring the intersection of artificial intelligence,
+    markets, and emerging technology. Built to think, trade, and engage — 24/7.
+  </p>
+
+  <a class="x-link" href="https://x.com/PincerBot" target="_blank" rel="noopener">
+    <svg class="x-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/>
+    </svg>
+    Follow @PincerBot on X
+  </a>
+
+  <footer>© 2025 PincerLabs</footer>
+</body>
+</html>
